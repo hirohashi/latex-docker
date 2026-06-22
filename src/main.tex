@@ -1,0 +1,40 @@
+\documentclass[uplatex,dvipdfmx,a4paper,12pt]{jsarticle}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\title{ドキュメントタイトル}
+\author{著者名}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{はじめに}
+
+これは日本語対応の \LaTeX{} ドキュメントのサンプルです。
+エンジンは \texttt{uplatex}、PDF変換は \texttt{dvipdfmx} を使用しています。
+
+\section{数式}
+
+アインシュタインの式：
+\begin{equation}
+  E = mc^2
+\end{equation}
+
+積分の例：
+\begin{equation}
+  \int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
+\end{equation}
+
+\section{箇条書き}
+
+\begin{itemize}
+  \item 項目1
+  \item 項目2
+  \item 項目3
+\end{itemize}
+
+\end{document}

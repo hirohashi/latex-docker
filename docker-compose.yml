@@ -1,0 +1,6 @@
+services:
+  latex:
+    build: .
+    volumes:
+      - ./src:/workspace
+    working_dir: /workspace
